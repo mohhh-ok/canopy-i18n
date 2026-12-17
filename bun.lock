@@ -4,6 +4,9 @@
   "workspaces": {
     "": {
       "name": "@repo/root",
+      "devDependencies": {
+        "@evilmartians/lefthook": "^2.2.4",
+      },
     },
     "examples/ai": {
       "name": "@repo/ai",
@@ -133,6 +136,8 @@
     "@eslint/object-schema": ["@eslint/object-schema@3.0.5", "", {}, "sha512-vqTaUEgxzm+YDSdElad6PiRoX4t8VGDjCtt05zn4nU810UIx/uNEV7/lZJ6KwFThKZOzOxzXy48da+No7HZaMw=="],
 
     "@eslint/plugin-kit": ["@eslint/plugin-kit@0.7.3", "", { "dependencies": { "@eslint/core": "^1.2.1", "levn": "^0.4.1" } }, "sha512-IkO+/KEUvwbVpiURZg+P7zF74z5Jxe0UgJxVni+RtoHQ6IZieXaO02kmadomap/q+l6bc/jdPGGqTjhuZnuz1Q=="],
+
+    "@evilmartians/lefthook": ["@evilmartians/lefthook@2.3.2", "", { "os": [ "!aix", "!sunos", "!freebsd", "!openbsd", ], "cpu": [ "x64", "ia32", "arm64", ], "hasInstallScript": true, "bin": { "lefthook": "bin/index.js" } }, "sha512-Y1D+bc26+8iaeJMwpeh6d3Zcw4abQmI8S2lIy9rZ98+2lqCbX6j0Ezk0XGMP0twjG4nV/LsuU/aTWjEUpnzDdA=="],
 
     "@humanfs/core": ["@humanfs/core@0.19.2", "", { "dependencies": { "@humanfs/types": "^0.15.0" } }, "sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA=="],
 
